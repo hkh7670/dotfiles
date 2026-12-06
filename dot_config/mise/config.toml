@@ -6,3 +6,4 @@ yarn = "4"
 # 에디터(nvim, Zed, VS Code)가 공통으로 쓰는 포매터
 google-java-format = "latest"
 ktlint = "latest"
+spring-boot = "4"
