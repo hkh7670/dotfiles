@@ -11,7 +11,7 @@ font-thicken = true
 font-feature = cv01
 
 # line height 조정
-adjust-cell-height = 20%
+adjust-cell-height = 25%
 
 
 # ── 윈도우 ──────────────────────────────────────────────────
